@@ -3,7 +3,7 @@
 
 package:
   name: r-sroc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a3815fbf0c78d9f03ff2c456f0573347d12cbf43173752c872aed9346176e632
 
 build:
-  number: 1008
+  number: 1009
   rpaths:
     - lib/R/lib/
     - lib/
